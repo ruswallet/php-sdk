@@ -36,8 +36,8 @@ final class ClientTest extends TestCase
         $response = $client->createApplication(new CreateApplicationRequest(
             orderId: 'SHOP-1',
             items: [new Item('iPhone', 100.0, 1, ItemType::Product)],
-            creditTypes: [CreditType::Classic],
             formSuccessUrl: 'https://shop/ok',
+            creditType: CreditType::Credit,
         ));
 
         self::assertSame(ApplicationStatus::Draft, $response->status);
@@ -69,8 +69,8 @@ final class ClientTest extends TestCase
             $client->createApplication(new CreateApplicationRequest(
                 orderId: '',
                 items: [new Item('x', 1.0)],
-                creditTypes: [CreditType::Classic],
                 formSuccessUrl: 'https://shop/ok',
+                creditType: CreditType::Credit,
             ));
             self::fail('Expected ValidationException.');
         } catch (ValidationException $e) {

@@ -5,6 +5,6 @@ namespace RusWallet\Sdk\Enums;
 
 enum CreditType: string
 {
-    case Classic = 'classic';
+    case Credit = 'credit';
     case Installment = 'installment';
 }

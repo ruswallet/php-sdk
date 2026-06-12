@@ -27,8 +27,8 @@ $response = $ruswallet->createApplication(new CreateApplicationRequest(
     items: [
         new Item('iPhone 15 Pro 256GB', 119990, 1, ItemType::Product),
     ],
-    creditTypes: [CreditType::Classic, CreditType::Installment],
     formSuccessUrl: 'https://shop.example.ru/order/12345/thanks',
+    creditType: CreditType::Installment, // or CreditType::Credit; default installment
     customer: new Customer(
         phone: '+79991234567',
         firstName: 'Иван',
