@@ -33,6 +33,9 @@ final class CreateApplicationRequest implements \JsonSerializable
     ) {
     }
 
+    /**
+     * @return array<string, mixed>
+     */
     public function jsonSerialize(): array
     {
         $payload = [

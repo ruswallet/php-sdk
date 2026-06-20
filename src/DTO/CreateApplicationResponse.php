@@ -7,6 +7,9 @@ use RusWallet\Sdk\Enums\ApplicationStatus;
 
 final class CreateApplicationResponse
 {
+    /**
+     * @param array<string, mixed> $raw
+     */
     public function __construct(
         public readonly string $id,
         public readonly string $orderId,
@@ -17,6 +20,9 @@ final class CreateApplicationResponse
     ) {
     }
 
+    /**
+     * @param array<string, mixed> $payload
+     */
     public static function fromArray(array $payload): self
     {
         $data = $payload['data'] ?? $payload;

@@ -4,10 +4,10 @@ declare(strict_types=1);
 namespace RusWallet\Sdk;
 
 use GuzzleHttp\Client as GuzzleClient;
+use GuzzleHttp\ClientInterface;
 use GuzzleHttp\Exception\BadResponseException;
 use GuzzleHttp\Exception\ConnectException;
 use GuzzleHttp\Exception\GuzzleException;
-use Psr\Http\Client\ClientInterface;
 use RusWallet\Sdk\DTO\CreateApplicationRequest;
 use RusWallet\Sdk\DTO\CreateApplicationResponse;
 use RusWallet\Sdk\Exception\ApiException;
