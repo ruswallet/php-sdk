@@ -1,6 +1,12 @@
 # RusWallet PHP SDK
 
-Official PHP SDK for the [RusWallet](https://ruswallet.example) credit/installment
+[![Packagist Version](https://img.shields.io/packagist/v/ruswallet/sdk.svg)](https://packagist.org/packages/ruswallet/sdk)
+[![Total Downloads](https://img.shields.io/packagist/dt/ruswallet/sdk.svg)](https://packagist.org/packages/ruswallet/sdk)
+[![PHP Version](https://img.shields.io/packagist/php-v/ruswallet/sdk.svg)](https://packagist.org/packages/ruswallet/sdk)
+[![CI](https://github.com/ruswallet/php-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/ruswallet/php-sdk/actions/workflows/ci.yml)
+[![License](https://img.shields.io/packagist/l/ruswallet/sdk.svg)](LICENSE)
+
+Official PHP SDK for the [RusWallet](https://ruswallet.ru) credit/installment
 API. Targets PHP 8.2+ and uses Guzzle for HTTP.
 
 ```bash
@@ -19,7 +25,7 @@ use RusWallet\Sdk\Enums\ItemType;
 
 $ruswallet = new Client(
     apiKey: getenv('RUSWALLET_API_KEY'),
-    baseUrl: 'https://api.ruswallet.example',
+    baseUrl: 'https://api.ruswallet.ru',
 );
 
 $response = $ruswallet->createApplication(new CreateApplicationRequest(
@@ -65,3 +71,10 @@ composer install
 composer test
 composer analyse
 ```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for conventions and
+[CHANGELOG.md](CHANGELOG.md) for release notes.
+
+## License
+
+Released under the [MIT License](LICENSE).

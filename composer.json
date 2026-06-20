@@ -4,6 +4,18 @@
     "type": "library",
     "license": "MIT",
     "keywords": ["ruswallet", "credit", "installment", "pos", "sdk"],
+    "homepage": "https://github.com/ruswallet/php-sdk",
+    "authors": [
+        {
+            "name": "Vladimir Zabelo",
+            "email": "vladimir.zabelo@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ruswallet/php-sdk/issues",
+        "source": "https://github.com/ruswallet/php-sdk"
+    },
     "require": {
         "php": "^8.2",
         "ext-json": "*",

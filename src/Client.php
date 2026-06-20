@@ -23,7 +23,7 @@ final class Client
 
     public function __construct(
         private readonly string $apiKey,
-        private readonly string $baseUrl = 'https://api.ruswallet.example',
+        private readonly string $baseUrl = 'https://api.ruswallet.ru',
         ?ClientInterface $http = null,
         private readonly float $timeout = 30.0,
     ) {
