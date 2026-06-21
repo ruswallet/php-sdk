@@ -15,6 +15,9 @@ final class Customer implements \JsonSerializable
     ) {
     }
 
+    /**
+     * @return array<string, string>
+     */
     public function jsonSerialize(): array
     {
         return array_filter([

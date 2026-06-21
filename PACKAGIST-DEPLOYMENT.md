@@ -303,8 +303,9 @@ package:
   consumer's lockfile wins.
 - **Constrain deps with caret, not exact pins:** `guzzlehttp/guzzle: ^7.5`, not `7.5.3`.
   Over-tight constraints cause "conflicting dependencies" in consumer projects.
-- **Prefer PSR interfaces over hard deps where practical.** This SDK already accepts a
-  PSR-18 `ClientInterface`, so an app can inject its own HTTP client — keep that.
+- **Allow HTTP-client injection for testability.** The `Client` constructor accepts a
+  `GuzzleHttp\ClientInterface`, so tests (and apps) can pass a mock handler. A future major
+  could widen this to PSR-18 (`sendRequest()`) if broker-agnostic clients are wanted.
 - **Keep `require-dev` out of the consumer's way** — PHPUnit/PHPStan/cs-fixer are dev-only
   and are excluded from the dist tarball via `.gitattributes export-ignore`.
 

@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- PHPStan level 8 now passes cleanly: typed the injected HTTP client as
+  `GuzzleHttp\ClientInterface` (it uses Guzzle's `request()`), and added array value-type
+  annotations to the DTO `jsonSerialize()` methods and `CreateApplicationResponse`.
+
 ## [0.1.0] - 2026-06-20
 
 ### Added
