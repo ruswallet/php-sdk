@@ -40,7 +40,7 @@ final class Client
 
     public function createApplication(CreateApplicationRequest $request): CreateApplicationResponse
     {
-        $payload = $this->request('POST', 'api/v1/applications', $request->jsonSerialize());
+        $payload = $this->request('POST', 'v1/applications', $request->jsonSerialize());
 
         return CreateApplicationResponse::fromArray($payload);
     }
@@ -50,7 +50,7 @@ final class Client
      */
     public function getApplication(string $uuid): array
     {
-        return $this->request('GET', 'api/v1/applications/' . $uuid);
+        return $this->request('GET', 'v1/applications/' . $uuid);
     }
 
     /**
@@ -58,7 +58,7 @@ final class Client
      */
     public function listStatuses(): array
     {
-        $payload = $this->request('GET', 'api/v1/statuses');
+        $payload = $this->request('GET', 'v1/statuses');
 
         return $payload['data'] ?? $payload;
     }
@@ -68,7 +68,7 @@ final class Client
      */
     public function listPoints(): array
     {
-        $payload = $this->request('GET', 'api/v1/points');
+        $payload = $this->request('GET', 'v1/points');
 
         return $payload['data'] ?? $payload;
     }
