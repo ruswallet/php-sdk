@@ -17,13 +17,13 @@ use RusWallet\Sdk\Exception\ValidationException;
 
 final class Client
 {
-    public const SDK_VERSION = '0.1.0';
+    public const SDK_VERSION = '0.1.3';
 
     private readonly ClientInterface $http;
 
     public function __construct(
         private readonly string $apiKey,
-        private readonly string $baseUrl = 'https://api.ruswallet.ru',
+        private readonly string $baseUrl = 'https://ruswallet.ru',
         ?ClientInterface $http = null,
         private readonly float $timeout = 30.0,
     ) {

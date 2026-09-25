@@ -48,7 +48,7 @@ Confirm the repo already contains the "professional" files (added in this repo):
 - [x] No stray files (`init.repo` removed)
 
 > ✅ The default API host in [src/Client.php](src/Client.php) and the README is the real
-> production host `https://api.ruswallet.ru`, so the SDK works without an explicit `baseUrl`.
+> production host `https://ruswallet.ru`, so the SDK works without an explicit `baseUrl`.
 >
 > ⚠️ Publishing makes the source **public**. The SDK holds no secrets (API keys are passed
 > at runtime by the caller), but do a final scan before pushing the repo public.

@@ -78,6 +78,18 @@ final class ClientTest extends TestCase
         }
     }
 
+    public function test_default_base_url_is_the_canonical_host(): void
+    {
+        // Without an injected HTTP client the SDK builds its own; its base URI must be the
+        // canonical API host, or every integration that relies on the default calls the
+        // wrong server without any error.
+        $client = new Client(apiKey: 'pk_test');
+
+        $http = (new \ReflectionProperty(Client::class, 'http'))->getValue($client);
+        self::assertInstanceOf(GuzzleClient::class, $http);
+        self::assertSame('https://ruswallet.ru/', (string) $http->getConfig('base_uri'));
+    }
+
     private function makeClient(MockHandler $mock): Client
     {
         $stack = HandlerStack::create($mock);

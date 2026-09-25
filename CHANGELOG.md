@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-09-25
+
+### Changed
+- The default `baseUrl` is now `https://ruswallet.ru`, and requests go to
+  `https://ruswallet.ru/api/v1/...` again. `https://api.ruswallet.ru` still answers, so clients
+  that pass it explicitly keep working.
+
+### Fixed
+- `User-Agent` reports the real SDK version (it said `0.1.0` in every release).
+
+## [0.1.2] - 2026-06-24
+
+### Changed
+- Requests used `v1/...` paths on `https://api.ruswallet.ru`. They work only through a rewrite on
+  that host, which is why 0.1.3 returns to `api/v1/...`.
+
+## [0.1.1] - 2026-06-21
+
 ### Fixed
 - PHPStan level 8 now passes cleanly: typed the injected HTTP client as
   `GuzzleHttp\ClientInterface` (it uses Guzzle's `request()`), and added array value-type

@@ -25,7 +25,7 @@ use RusWallet\Sdk\Enums\ItemType;
 
 $ruswallet = new Client(
     apiKey: getenv('RUSWALLET_API_KEY'),
-    baseUrl: 'https://api.ruswallet.ru',
+    baseUrl: 'https://ruswallet.ru',
 );
 
 $response = $ruswallet->createApplication(new CreateApplicationRequest(
